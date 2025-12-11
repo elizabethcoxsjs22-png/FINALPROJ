@@ -1,0 +1,1031 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="S03-qw-O9A">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Map view configurations" minToolsVersion="14.0"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Learn-->
+        <scene sceneID="Vr6-OW-Msv">
+            <objects>
+                <viewController storyboardIdentifier="LearnViewController" title="Learn" id="uRa-Wg-TtT" customClass="LearnViewController" customModule="CoxElizabeth_FinalProject" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="fzR-Oh-0gT">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" fixedFrame="YES" axis="vertical" spacing="32" translatesAutoresizingMaskIntoConstraints="NO" id="Kph-XT-z7B">
+                                <rect key="frame" x="-4" y="-6716" width="401" height="31504"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="B9l-dJ-acq">
+                                        <rect key="frame" x="0.0" y="0.0" width="401" height="20"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="LEARN" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oIs-2Q-LTq">
+                                                <rect key="frame" x="0.0" y="0.0" width="401" height="20"/>
+                                                <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="20"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <color key="backgroundColor" name="Views"/>
+                                    </stackView>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="w4i-6d-xKX" userLabel="GodView">
+                                        <rect key="frame" x="0.0" y="52" width="401" height="288"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="LYB-Xz-xgX">
+                                                <rect key="frame" x="16" y="16" width="369" height="256"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Who is God?" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="paW-nb-nzT">
+                                                        <rect key="frame" x="0.0" y="0.0" width="369" height="88"/>
+                                                        <fontDescription key="fontDescription" name="HiraMinProN-W6" family="Hiragino Mincho ProN" pointSize="20"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Qrm-WE-TV4">
+                                                        <rect key="frame" x="0.0" y="96" width="369" height="160"/>
+                                                        <string key="text">God is the Creator of all things and the source of life, love, and purpose. 
+
+Key truths about God:
+• He is eternal and all-powerful
+• He loves every person deeply
+• He desires relationship with us
+
+Christianity teaches that God exists as Father, Son, and Holy Spirit—three persons, one God.</string>
+                                                        <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" red="1" green="0.94163135809999998" blue="0.95708408889999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <constraints>
+                                            <constraint firstAttribute="bottom" secondItem="LYB-Xz-xgX" secondAttribute="bottom" constant="16" id="1V4-za-iT1"/>
+                                            <constraint firstItem="LYB-Xz-xgX" firstAttribute="top" secondItem="w4i-6d-xKX" secondAttribute="top" constant="16" id="FMa-8b-1sA"/>
+                                            <constraint firstItem="LYB-Xz-xgX" firstAttribute="leading" secondItem="w4i-6d-xKX" secondAttribute="leading" constant="16" id="hOY-OD-1dK"/>
+                                            <constraint firstAttribute="trailing" secondItem="LYB-Xz-xgX" secondAttribute="trailing" constant="16" id="nCk-fe-KQB"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadium">
+                                                <integer key="value" value="16"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.shadowOpacity">
+                                                <real key="value" value="0.20000000000000001"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.shadowRadius">
+                                                <integer key="value" value="6"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="size" keyPath="layer.shadowOffset">
+                                                <size key="value" width="0.0" height="4"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </view>
+                                    <view contentMode="scaleToFill" id="lDl-aJ-66w" userLabel="JesusView">
+                                        <rect key="frame" x="0.0" y="84" width="401" height="0.0"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="P0O-Qu-U5S">
+                                                <rect key="frame" x="16" y="16" width="369" height="236"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Who is Jesus?" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8mX-Qh-t4h">
+                                                        <rect key="frame" x="0.0" y="0.0" width="369" height="20"/>
+                                                        <fontDescription key="fontDescription" name="HiraMinProN-W6" family="Hiragino Mincho ProN" pointSize="20"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mq6-lI-4yn">
+                                                        <rect key="frame" x="0.0" y="28" width="369" height="208"/>
+                                                        <string key="text">Jesus is God's Son who became human to save humanity from sin and death.
+
+What Jesus did:
+• Lived a perfect, sinless life
+• Died on a cross to pay for our sins
+• Rose from the dead three days later
+• Offers forgiveness and new life to all
+
+Through Jesus, anyone can have forgiveness, restoration, and a personal relationship with God. He is the central figure of Christianity and the bridge between God and humanity.</string>
+                                                        <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <viewLayoutGuide key="safeArea" id="arS-ZT-iZ0"/>
+                                        <color key="backgroundColor" red="1" green="0.94163135809999998" blue="0.95708408889999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <constraints>
+                                            <constraint firstItem="P0O-Qu-U5S" firstAttribute="leading" secondItem="lDl-aJ-66w" secondAttribute="leading" constant="16" id="36Z-gU-mer"/>
+                                            <constraint firstItem="P0O-Qu-U5S" firstAttribute="top" secondItem="lDl-aJ-66w" secondAttribute="top" constant="16" id="DNm-cY-B5K"/>
+                                            <constraint firstAttribute="bottom" secondItem="P0O-Qu-U5S" secondAttribute="bottom" constant="16" id="KMe-XU-6sU"/>
+                                            <constraint firstAttribute="trailing" secondItem="P0O-Qu-U5S" secondAttribute="trailing" constant="16" id="zRx-Pg-f1z"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadium">
+                                                <integer key="value" value="16"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.shadowOpacity">
+                                                <real key="value" value="0.20000000000000001"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.shadowRadius">
+                                                <integer key="value" value="6"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="size" keyPath="layer.shadowOffset">
+                                                <size key="value" width="0.0" height="4"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </view>
+                                    <view contentMode="scaleToFill" id="uje-EA-6Cf" userLabel="BibleView">
+                                        <rect key="frame" x="0.0" y="116" width="401" height="0.0"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="wwu-vA-TZc">
+                                                <rect key="frame" x="16" y="16" width="369" height="332"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="What is the Bible?" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pKH-7g-sM8">
+                                                        <rect key="frame" x="0.0" y="0.0" width="369" height="20"/>
+                                                        <fontDescription key="fontDescription" name="HiraMinProN-W6" family="Hiragino Mincho ProN" pointSize="20"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0kV-MM-e3s">
+                                                        <rect key="frame" x="0.0" y="28" width="369" height="304"/>
+                                                        <string key="text">The Bible is a unified collection of sacred writings that tells the story of God’s relationship with humanity across history, poetry, prophecy, wisdom, and personal testimony. Written by dozens of authors over more than a thousand years and across multiple cultures and languages, it presents one continuous narrative: 
+Creation ➡ fall (sin) ➡ redemption ➡ restoration
+
+At its heart, the Bible reveals: 
+• The character of God—His justice, mercy, faithfulness, and love
+• Centers on the life, death, and resurrection of Jesus Christ as the fulfillment of God’s promises
+
+It functions not only as a historical record and a literary masterpiece, but as a living guide for faith, morality, purpose, and hope.</string>
+                                                        <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <viewLayoutGuide key="safeArea" id="pdX-Ed-4bT"/>
+                                        <color key="backgroundColor" red="1" green="0.94163135809999998" blue="0.95708408889999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="wwu-vA-TZc" secondAttribute="trailing" constant="16" id="Hd8-T5-4eM"/>
+                                            <constraint firstItem="wwu-vA-TZc" firstAttribute="leading" secondItem="uje-EA-6Cf" secondAttribute="leading" constant="16" id="huy-7e-KMF"/>
+                                            <constraint firstItem="wwu-vA-TZc" firstAttribute="top" secondItem="uje-EA-6Cf" secondAttribute="top" constant="16" id="igN-UN-ZN6"/>
+                                            <constraint firstAttribute="bottom" secondItem="wwu-vA-TZc" secondAttribute="bottom" constant="16" id="jsf-dh-nbm"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadium">
+                                                <integer key="value" value="16"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.shadowOpacity">
+                                                <real key="value" value="0.20000000000000001"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.shadowRadius">
+                                                <integer key="value" value="6"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="size" keyPath="layer.shadowOffset">
+                                                <size key="value" width="0.0" height="4"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </view>
+                                    <view contentMode="scaleToFill" id="2BE-as-lxJ" userLabel="BibleStoryView">
+                                        <rect key="frame" x="0.0" y="148" width="401" height="0.0"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="U8V-uP-JDN">
+                                                <rect key="frame" x="16" y="16" width="369" height="428"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="What story does the Bible tell?" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="FP4-5o-Z71">
+                                                        <rect key="frame" x="0.0" y="0.0" width="369" height="20"/>
+                                                        <fontDescription key="fontDescription" name="HiraMinProN-W6" family="Hiragino Mincho ProN" pointSize="20"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="54A-mU-frV">
+                                                        <rect key="frame" x="0.0" y="28" width="369" height="400"/>
+                                                        <mutableString key="text">The Bible is a historical and theological narrative, tracing the relationship between God and humanity from the dawn of creation to the hope of eternal life.  
+1. It opens in Genesis with the creation of the earth and skies, the formation of humanity, and the rupture caused by sin.  
+2. The historical books of the Old Testament then follow the rise and fall of Israel across generations—its victories and failures, its faithfulness and rebellion—revealing a covenant relationship marked by both human weakness and divine mercy.  
+‣‣Threaded through this history, the book of Proverbs provides 31 chapters on wisdom, while Psalms gives poetic voice to human emotion, echoing with songs of joy, cries of grief, and prayers formed in fear, love, and hope.  
+3. The narrative reaches its turning point in the Gospels, where the life, death, and resurrection of Jesus Christ are presented as the fulfillment of centuries of promise.  
+4. The remaining New Testament writings then trace the spread of the early church and articulate how faith reshapes daily life.  </mutableString>
+                                                        <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <viewLayoutGuide key="safeArea" id="RQV-Qo-i1J"/>
+                                        <color key="backgroundColor" red="1" green="0.94163135809999998" blue="0.95708408889999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <constraints>
+                                            <constraint firstItem="U8V-uP-JDN" firstAttribute="leading" secondItem="2BE-as-lxJ" secondAttribute="leading" constant="16" id="Ix4-fH-TCj"/>
+                                            <constraint firstItem="U8V-uP-JDN" firstAttribute="top" secondItem="2BE-as-lxJ" secondAttribute="top" constant="16" id="Txt-bA-kHE"/>
+                                            <constraint firstAttribute="bottom" secondItem="U8V-uP-JDN" secondAttribute="bottom" constant="16" id="UK6-Ug-Mpg"/>
+                                            <constraint firstAttribute="trailing" secondItem="U8V-uP-JDN" secondAttribute="trailing" constant="16" id="pPj-cT-PL4"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadium">
+                                                <integer key="value" value="16"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.shadowOpacity">
+                                                <real key="value" value="0.20000000000000001"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.shadowRadius">
+                                                <integer key="value" value="6"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="size" keyPath="layer.shadowOffset">
+                                                <size key="value" width="0.0" height="4"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </view>
+                                    <view contentMode="scaleToFill" id="GyL-Cv-4EY" userLabel="BibleTrustView">
+                                        <rect key="frame" x="0.0" y="180" width="401" height="29912"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="U0G-GA-t6L">
+                                                <rect key="frame" x="16" y="16" width="369" height="29880"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="How trustworthy are the scriptures?" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ue0-Nr-9cc">
+                                                        <rect key="frame" x="0.0" y="0.0" width="369" height="29248"/>
+                                                        <fontDescription key="fontDescription" name="HiraMinProN-W6" family="Hiragino Mincho ProN" pointSize="20"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="TJg-i1-AzC">
+                                                        <rect key="frame" x="0.0" y="29256" width="369" height="624"/>
+                                                        <string key="text">Scholars use a discipline called textual criticism to evaluate ancient documents by examining:  
+1. how early the surviving copies were written  
+2. how many of them exist 
+ 
+The closer the copies are to the originals and the greater their number, the more reliable the text. By this standard, the New Testament is unmatched among ancient writings. 
+ ➼ Works like Julius Caesar’s Gallic War survive in only about ten copies, the earliest of which appears nearly a millennium after the original was written
+ ➼ Meanwhile, the New Testament is supported by over 24,000 surviving manuscripts, with some dating within just a few centuries of the original documents—and even earlier in fragmentary form. 
+
+Beyond the manuscripts themselves, the existence and many life events of Jesus are also confirmed by non-Christian historians such as Tacitus, Suetonius, and the Jewish scholar Josephus, strengthening the Bible’s historical credibility. 
+
+The books of the New Testament were widely circulated among early Christians by the second century and formally recognized as authoritative by church leaders at the end of the fourth century, while the Old Testament had already been preserved for centuries before the time of Christ.
+ 
+Together, this extraordinary volume of manuscripts, external historical confirmation, and careful preservation across generations forms a compelling case that the Bible we read today faithfully reflects its original writings.</string>
+                                                        <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <viewLayoutGuide key="safeArea" id="Rwt-7x-YCx"/>
+                                        <color key="backgroundColor" red="1" green="0.94163135809999998" blue="0.95708408889999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <constraints>
+                                            <constraint firstItem="U0G-GA-t6L" firstAttribute="leading" secondItem="GyL-Cv-4EY" secondAttribute="leading" constant="16" id="Caa-x7-xtQ"/>
+                                            <constraint firstAttribute="trailing" secondItem="U0G-GA-t6L" secondAttribute="trailing" constant="16" id="CqP-bX-s0e"/>
+                                            <constraint firstItem="U0G-GA-t6L" firstAttribute="top" secondItem="GyL-Cv-4EY" secondAttribute="top" constant="16" id="JCF-ve-nvn"/>
+                                            <constraint firstAttribute="bottom" secondItem="U0G-GA-t6L" secondAttribute="bottom" constant="16" id="Vsm-a3-HLM"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadium">
+                                                <integer key="value" value="16"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.shadowOpacity">
+                                                <real key="value" value="0.20000000000000001"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.shadowRadius">
+                                                <integer key="value" value="6"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="size" keyPath="layer.shadowOffset">
+                                                <size key="value" width="0.0" height="4"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </view>
+                                    <view contentMode="scaleToFill" ambiguous="YES" id="qsz-wN-2d3" userLabel="ResourcesView">
+                                        <rect key="frame" x="0.0" y="30124" width="401" height="0.0"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="PEb-iU-lAo">
+                                                <rect key="frame" x="16" y="16" width="369" height="92"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="What about human resources?" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3OO-MJ-O3F">
+                                                        <rect key="frame" x="0.0" y="0.0" width="369" height="20"/>
+                                                        <fontDescription key="fontDescription" name="HiraMinProN-W6" family="Hiragino Mincho ProN" pointSize="20"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fWM-41-bZh">
+                                                        <rect key="frame" x="0.0" y="28" width="369" height="64"/>
+                                                        <string key="text">We believe God empowers humans to help other humans. At UT, we have so many resources. You're never alone - use these at any time.</string>
+                                                        <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <viewLayoutGuide key="safeArea" id="TJQ-AT-g5L"/>
+                                        <color key="backgroundColor" red="1" green="0.94163135809999998" blue="0.95708408889999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <constraints>
+                                            <constraint firstItem="PEb-iU-lAo" firstAttribute="top" secondItem="qsz-wN-2d3" secondAttribute="top" constant="16" id="9k7-1i-bbx"/>
+                                            <constraint firstAttribute="bottom" secondItem="PEb-iU-lAo" secondAttribute="bottom" constant="16" id="cTb-Dr-WSI"/>
+                                            <constraint firstAttribute="trailing" secondItem="PEb-iU-lAo" secondAttribute="trailing" constant="16" id="h0Z-6u-gkA"/>
+                                            <constraint firstItem="PEb-iU-lAo" firstAttribute="leading" secondItem="qsz-wN-2d3" secondAttribute="leading" constant="16" id="z0a-jI-Ga9"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadium">
+                                                <integer key="value" value="16"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.shadowOpacity">
+                                                <real key="value" value="0.20000000000000001"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.shadowRadius">
+                                                <integer key="value" value="6"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="size" keyPath="layer.shadowOffset">
+                                                <size key="value" width="0.0" height="4"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </view>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="nsq-Jv-KnM"/>
+                        <color key="backgroundColor" name="App Background"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Learn" image="lightbulb.max" catalog="system" id="mjV-8d-IJD"/>
+                    <connections>
+                        <outlet property="bibleStoryView" destination="2BE-as-lxJ" id="N88-EW-oOj"/>
+                        <outlet property="bibleTrustView" destination="GyL-Cv-4EY" id="a55-B6-XXG"/>
+                        <outlet property="bibleView" destination="uje-EA-6Cf" id="gAX-4g-Lib"/>
+                        <outlet property="godView" destination="w4i-6d-xKX" id="TZE-qQ-zGb"/>
+                        <outlet property="jesusView" destination="lDl-aJ-66w" id="BtO-sy-PFs"/>
+                        <outlet property="resourcesView" destination="qsz-wN-2d3" id="iFh-iV-oG1"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="E2L-Yr-sta" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2139.6946564885498" y="-137.32394366197184"/>
+        </scene>
+        <!--Settings-->
+        <scene sceneID="joh-mW-VHA">
+            <objects>
+                <viewController storyboardIdentifier="SettingsViewController" title="Settings" id="Hbv-m7-w4q" customClass="SettingsViewController" customModule="CoxElizabeth_FinalProject" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="kce-3b-vM0">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="LkE-Es-8zk">
+                                <rect key="frame" x="154.33333333333334" y="580.66666666666663" width="84.666666666666657" height="34.333333333333371"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Log Out"/>
+                                <connections>
+                                    <action selector="logoutButtonTapped:" destination="Hbv-m7-w4q" eventType="touchUpInside" id="LGL-0s-eIf"/>
+                                </connections>
+                            </button>
+                            <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" axis="vertical" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="qFU-bI-3Ha">
+                                <rect key="frame" x="20" y="385" width="320" height="108"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="zp6-GG-Mtw" userLabel="Dark/Light Mode">
+                                        <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                                        <subviews>
+                                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" title="Dark Mode" translatesAutoresizingMaskIntoConstraints="NO" id="Irb-Po-DGU">
+                                                <rect key="frame" x="0.0" y="6.6666666666666679" width="51" height="31.000000000000004"/>
+                                                <connections>
+                                                    <action selector="darkModeSwitchChanged:" destination="Hbv-m7-w4q" eventType="valueChanged" id="AGZ-Rk-hY4"/>
+                                                </connections>
+                                            </switch>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Dark Mode" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rae-hM-nnZ">
+                                                <rect key="frame" x="59" y="11.999999999999998" width="261" height="20.333333333333329"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <color key="backgroundColor" name="Views"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="YK9-FA-HDX"/>
+                                        </constraints>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="FYq-bV-x2s" userLabel="Daily Prayer Reminders">
+                                        <rect key="frame" x="0.0" y="64" width="320" height="44"/>
+                                        <subviews>
+                                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="OBb-Zv-Nhf">
+                                                <rect key="frame" x="0.0" y="6.6666666666666714" width="51" height="31"/>
+                                                <connections>
+                                                    <action selector="prayerReminderSwitchChanged:" destination="Hbv-m7-w4q" eventType="valueChanged" id="Qlc-fk-L0f"/>
+                                                </connections>
+                                            </switch>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Daily Prayer Reminder" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="P7m-NI-IwC">
+                                                <rect key="frame" x="59" y="11.999999999999998" width="261" height="20.333333333333329"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <color key="backgroundColor" name="Views"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="smr-Dh-QsQ"/>
+                                        </constraints>
+                                    </stackView>
+                                    <datePicker hidden="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" datePickerMode="time" minuteInterval="1" style="wheels" translatesAutoresizingMaskIntoConstraints="NO" id="6JD-sA-uL6">
+                                        <rect key="frame" x="0.0" y="118" width="320" height="150"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="150" id="HQO-QV-dft"/>
+                                        </constraints>
+                                        <connections>
+                                            <action selector="prayerTimeChanged:" destination="Hbv-m7-w4q" eventType="valueChanged" id="eBQ-JZ-HJf"/>
+                                        </connections>
+                                    </datePicker>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="6JD-sA-uL6" firstAttribute="leading" secondItem="qFU-bI-3Ha" secondAttribute="leading" constant="20" id="7fK-bg-n6Z"/>
+                                    <constraint firstItem="FYq-bV-x2s" firstAttribute="top" secondItem="zp6-GG-Mtw" secondAttribute="bottom" constant="40" id="Fpo-vr-Hgk"/>
+                                    <constraint firstItem="zp6-GG-Mtw" firstAttribute="top" secondItem="qFU-bI-3Ha" secondAttribute="top" constant="40" id="Yd8-Ke-jWx"/>
+                                    <constraint firstItem="zp6-GG-Mtw" firstAttribute="leading" secondItem="qFU-bI-3Ha" secondAttribute="leading" constant="20" id="ZZP-7k-XRa"/>
+                                    <constraint firstItem="FYq-bV-x2s" firstAttribute="leading" secondItem="qFU-bI-3Ha" secondAttribute="leading" constant="20" id="fFL-S7-779"/>
+                                    <constraint firstItem="6JD-sA-uL6" firstAttribute="top" secondItem="FYq-bV-x2s" secondAttribute="bottom" constant="10" id="fTJ-Ee-sOL"/>
+                                    <constraint firstAttribute="trailing" secondItem="FYq-bV-x2s" secondAttribute="trailing" constant="20" id="lD8-z7-VuK"/>
+                                    <constraint firstAttribute="trailing" secondItem="6JD-sA-uL6" secondAttribute="trailing" constant="20" id="nxE-3u-Czm"/>
+                                    <constraint firstAttribute="trailing" secondItem="zp6-GG-Mtw" secondAttribute="trailing" constant="20" id="qgQ-7G-8yB"/>
+                                </constraints>
+                            </stackView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Settings" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="w8y-le-F6f">
+                                <rect key="frame" x="157.33333333333334" y="198" width="78.333333333333343" height="20"/>
+                                <fontDescription key="fontDescription" name="HiraMinProN-W6" family="Hiragino Mincho ProN" pointSize="20"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Signed in as someone@example.com" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sDo-rR-Q44">
+                                <rect key="frame" x="20" y="238" width="353" height="16"/>
+                                <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                <color key="textColor" red="0.096049996720000003" green="0.072398965260000003" blue="0.32735985820000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="dq7-Zk-ezU"/>
+                        <color key="backgroundColor" name="App Background"/>
+                        <constraints>
+                            <constraint firstItem="w8y-le-F6f" firstAttribute="centerX" secondItem="kce-3b-vM0" secondAttribute="centerX" id="1La-mN-dDg"/>
+                            <constraint firstItem="LkE-Es-8zk" firstAttribute="centerX" secondItem="kce-3b-vM0" secondAttribute="centerX" id="7uN-GW-Tdc"/>
+                            <constraint firstItem="dq7-Zk-ezU" firstAttribute="trailing" secondItem="sDo-rR-Q44" secondAttribute="trailing" constant="20" id="OT6-B8-Txs"/>
+                            <constraint firstItem="sDo-rR-Q44" firstAttribute="leading" secondItem="dq7-Zk-ezU" secondAttribute="leading" constant="20" id="d24-fF-PYv"/>
+                            <constraint firstItem="dq7-Zk-ezU" firstAttribute="bottom" secondItem="LkE-Es-8zk" secondAttribute="bottom" constant="120" id="dzU-3N-2PA"/>
+                            <constraint firstItem="w8y-le-F6f" firstAttribute="top" secondItem="dq7-Zk-ezU" secondAttribute="top" constant="80" id="qdE-bu-qXz"/>
+                            <constraint firstItem="sDo-rR-Q44" firstAttribute="top" secondItem="w8y-le-F6f" secondAttribute="bottom" constant="20" id="v0f-fY-ala"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Settings" image="gearshape" catalog="system" id="RhU-2U-LXb"/>
+                    <connections>
+                        <outlet property="darkModeSwitch" destination="Irb-Po-DGU" id="V76-o4-1nf"/>
+                        <outlet property="emailLabel" destination="sDo-rR-Q44" id="248-uR-pnH"/>
+                        <outlet property="prayerReminderSwitch" destination="OBb-Zv-Nhf" id="aOs-Pb-Gyq"/>
+                        <outlet property="prayerTimePicker" destination="6JD-sA-uL6" id="MOn-Fv-iU4"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="aUD-Ur-280" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4414.5038167938928" y="-149.29577464788733"/>
+        </scene>
+        <!--Gather-->
+        <scene sceneID="ZkG-Cs-Dc2">
+            <objects>
+                <viewController storyboardIdentifier="GatherViewController" title="Gather" id="LXa-mU-7ig" customClass="GatherViewController" customModule="CoxElizabeth_FinalProject" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="HbS-nq-5Zi">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="okm-n2-cyF">
+                                <rect key="frame" x="16" y="134" width="361" height="33"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="32" id="FL1-P4-3zE"/>
+                                </constraints>
+                                <segments>
+                                    <segment title="Ministries"/>
+                                    <segment title="Churches"/>
+                                </segments>
+                                <connections>
+                                    <action selector="segmentChanged:" destination="LXa-mU-7ig" eventType="valueChanged" id="wOa-o8-VZk"/>
+                                </connections>
+                            </segmentedControl>
+                            <mapView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="mi7-U0-38A">
+                                <rect key="frame" x="0.0" y="174" width="393" height="561"/>
+                                <standardMapConfiguration key="preferredConfiguration"/>
+                            </mapView>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="db0-M9-yE1">
+                                <rect key="frame" x="0.0" y="174" width="393" height="561"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="MinistryCell" textLabel="Qjl-GP-MDt" detailTextLabel="arZ-zk-umT" style="IBUITableViewCellStyleSubtitle" id="60G-Rw-cqz">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="43.666667938232422"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="60G-Rw-cqz" id="s8U-Ot-WE8">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="43.666667938232422"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="Qjl-GP-MDt">
+                                                    <rect key="frame" x="20" y="6.0000000000000009" width="25" height="14.333333333333334"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="0.0"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Subtitle" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="arZ-zk-umT">
+                                                    <rect key="frame" x="19.999999999999996" y="22.333333333333336" width="43.666666666666664" height="14.333333333333334"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="0.0"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="LXa-mU-7ig" id="bdu-tv-fXz"/>
+                                    <outlet property="delegate" destination="LXa-mU-7ig" id="dml-iS-Sjy"/>
+                                </connections>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="IwV-0e-c6G"/>
+                        <color key="backgroundColor" name="App Background"/>
+                        <constraints>
+                            <constraint firstItem="db0-M9-yE1" firstAttribute="top" secondItem="okm-n2-cyF" secondAttribute="bottom" constant="8" id="1rK-pI-ya5"/>
+                            <constraint firstItem="db0-M9-yE1" firstAttribute="leading" secondItem="IwV-0e-c6G" secondAttribute="leading" id="Dz4-gM-wrr"/>
+                            <constraint firstItem="mi7-U0-38A" firstAttribute="leading" secondItem="IwV-0e-c6G" secondAttribute="leading" id="FHl-pn-YOS"/>
+                            <constraint firstItem="db0-M9-yE1" firstAttribute="bottom" secondItem="IwV-0e-c6G" secondAttribute="bottom" id="ObJ-CC-maM"/>
+                            <constraint firstItem="IwV-0e-c6G" firstAttribute="trailing" secondItem="mi7-U0-38A" secondAttribute="trailing" id="Tar-du-zKR"/>
+                            <constraint firstItem="mi7-U0-38A" firstAttribute="bottom" secondItem="IwV-0e-c6G" secondAttribute="bottom" id="YPm-iF-9Wk"/>
+                            <constraint firstItem="okm-n2-cyF" firstAttribute="top" secondItem="IwV-0e-c6G" secondAttribute="top" constant="16" id="aDB-dE-D7q"/>
+                            <constraint firstItem="mi7-U0-38A" firstAttribute="top" secondItem="okm-n2-cyF" secondAttribute="bottom" constant="8" id="f2S-cO-NFy"/>
+                            <constraint firstItem="db0-M9-yE1" firstAttribute="trailing" secondItem="IwV-0e-c6G" secondAttribute="trailing" id="qgZ-zl-vwT"/>
+                            <constraint firstItem="okm-n2-cyF" firstAttribute="leading" secondItem="IwV-0e-c6G" secondAttribute="leading" constant="16" id="wKt-74-evL"/>
+                            <constraint firstItem="IwV-0e-c6G" firstAttribute="trailing" secondItem="okm-n2-cyF" secondAttribute="trailing" constant="16" id="yYE-5x-6rC"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Gather" image="mappin.and.ellipse" catalog="system" id="wLI-fe-kVd"/>
+                    <connections>
+                        <outlet property="mapView" destination="mi7-U0-38A" id="ThI-CH-Ltb"/>
+                        <outlet property="segmentedControl" destination="okm-n2-cyF" id="rti-Nh-zUz"/>
+                        <outlet property="tableView" destination="db0-M9-yE1" id="rmP-Bd-yRH"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="N4i-eh-8Ik" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="980.91603053435108" y="-137.32394366197184"/>
+        </scene>
+        <!--Journal-->
+        <scene sceneID="jNQ-pJ-F3f">
+            <objects>
+                <viewController storyboardIdentifier="JournalViewController" title="Journal" id="BYl-TE-jm5" customClass="JournalViewController" customModule="CoxElizabeth_FinalProject" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="buH-Li-SLu">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="EXc-3P-PQY">
+                                <rect key="frame" x="16" y="138" width="345" height="577"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Today's Date" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="E2K-eG-uF8">
+                                        <rect key="frame" x="0.0" y="0.0" width="345" height="41"/>
+                                        <fontDescription key="fontDescription" name="HiraMinProN-W6" family="Hiragino Mincho ProN" pointSize="20"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="yNI-BA-qzN">
+                                        <rect key="frame" x="0.0" y="57" width="345" height="400"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="400" id="8iU-Dc-QNH"/>
+                                        </constraints>
+                                        <string key="text">Write your prayers, thoughts, reflections, and more...
+
+</string>
+                                        <color key="textColor" systemColor="systemGray4Color"/>
+                                        <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                    </textView>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gJH-rM-z2N">
+                                        <rect key="frame" x="0.0" y="473" width="345" height="44"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="yHJ-oD-tt7"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Save Entry">
+                                            <color key="baseForegroundColor" red="0.15492366321787709" green="0.52265222295257741" blue="0.14777386585256874" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="saveEntryTapped:" destination="BYl-TE-jm5" eventType="touchUpInside" id="qbV-5w-Bm5"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ZOr-B6-A2W">
+                                        <rect key="frame" x="0.0" y="533" width="345" height="44"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="F6Y-YN-WXb"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Delete Entry">
+                                            <color key="baseForegroundColor" red="0.61368395618556704" green="0.3077351700085707" blue="0.28979335425590963" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="deleteButtonTapped:" destination="BYl-TE-jm5" eventType="touchUpInside" id="f5x-Xs-Kyu"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Xud-W4-KQN"/>
+                        <color key="backgroundColor" name="App Background"/>
+                        <constraints>
+                            <constraint firstAttribute="trailingMargin" secondItem="EXc-3P-PQY" secondAttribute="trailing" constant="16" id="Awa-Hk-iXz"/>
+                            <constraint firstItem="EXc-3P-PQY" firstAttribute="top" secondItem="Xud-W4-KQN" secondAttribute="top" constant="20" id="Kgb-r5-Le8"/>
+                            <constraint firstItem="Xud-W4-KQN" firstAttribute="bottom" secondItem="EXc-3P-PQY" secondAttribute="bottom" constant="20" id="PLU-bq-Zsm"/>
+                            <constraint firstItem="EXc-3P-PQY" firstAttribute="leading" secondItem="Xud-W4-KQN" secondAttribute="leading" constant="16" id="j3W-ym-PP7"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Journal" image="pencil.and.scribble" catalog="system" id="PKB-Pu-bQA"/>
+                    <connections>
+                        <outlet property="dateLabel" destination="E2K-eG-uF8" id="wDa-rq-iJc"/>
+                        <outlet property="deleteButton" destination="ZOr-B6-A2W" id="LYd-Xc-gd7"/>
+                        <outlet property="textView" destination="yNI-BA-qzN" id="VOg-v8-ofo"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="tAK-hO-rL0" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3362.5954198473282" y="-137.32394366197184"/>
+        </scene>
+        <!--Home-->
+        <scene sceneID="XFp-Pw-QEX">
+            <objects>
+                <viewController storyboardIdentifier="HomeViewController" title="Home" id="3u9-bU-J5u" customClass="HomeViewController" customModule="CoxElizabeth_FinalProject" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Bbn-2l-5kD">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="30" translatesAutoresizingMaskIntoConstraints="NO" id="zy2-AG-MRA">
+                                <rect key="frame" x="20" y="254.66666666666666" width="353" height="385.33333333333337"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Huj-BJ-DaW">
+                                        <rect key="frame" x="0.0" y="0.0" width="353" height="128"/>
+                                        <string key="text">
+And let us consider how we may spur one another on toward love and good deeds, 25 not giving up meeting together, as some are in the habit of doing, but encouraging one another—and all the more as you see the Day approaching.
+</string>
+                                        <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                        <color key="textColor" name="Text: Primary"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cfO-RR-sUx">
+                                        <rect key="frame" x="0.0" y="158.00000000000003" width="353" height="34.333333333333343"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Find a Church">
+                                            <backgroundConfiguration key="background" cornerRadius="12">
+                                                <color key="backgroundColor" name="Views"/>
+                                            </backgroundConfiguration>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="findChurchButtonTapped:" destination="3u9-bU-J5u" eventType="touchUpInside" id="dAU-jc-oLJ"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vaq-a8-TsV">
+                                        <rect key="frame" x="0.0" y="222.33333333333334" width="353" height="34.333333333333343"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Campus Ministries">
+                                            <backgroundConfiguration key="background" cornerRadius="12"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="campusMinistriesButtonTapped:" destination="3u9-bU-J5u" eventType="touchUpInside" id="aFE-48-9vC"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="faV-Q8-pp2">
+                                        <rect key="frame" x="0.0" y="286.66666666666674" width="353" height="34.333333333333314"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Learn About God">
+                                            <backgroundConfiguration key="background" cornerRadius="12"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="learnAboutGodButtonTapped:" destination="3u9-bU-J5u" eventType="touchUpInside" id="2Qk-Gg-Smz"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="tIX-IG-U52">
+                                        <rect key="frame" x="0.0" y="351" width="353" height="34.333333333333314"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Open Journal">
+                                            <backgroundConfiguration key="background" cornerRadius="12"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="openJournalButtonTapped:" destination="3u9-bU-J5u" eventType="touchUpInside" id="X9f-H8-NvL"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" name="Views"/>
+                            </stackView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="UNITY" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gFm-c7-zL8">
+                                <rect key="frame" x="20" y="138" width="353" height="61"/>
+                                <fontDescription key="fontDescription" name="HiraMaruProN-W4" family="Hiragino Maru Gothic ProN" pointSize="61"/>
+                                <color key="textColor" name="Views"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="xxE-rM-8bB"/>
+                        <color key="backgroundColor" name="App Background"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="zy2-AG-MRA" secondAttribute="trailing" constant="20" id="4La-cC-yHY"/>
+                            <constraint firstItem="zy2-AG-MRA" firstAttribute="centerX" secondItem="Bbn-2l-5kD" secondAttribute="centerX" id="l8l-aS-M7y"/>
+                            <constraint firstItem="gFm-c7-zL8" firstAttribute="top" secondItem="xxE-rM-8bB" secondAttribute="top" constant="20" id="lDF-vq-foH"/>
+                            <constraint firstItem="zy2-AG-MRA" firstAttribute="leading" secondItem="Bbn-2l-5kD" secondAttribute="leading" constant="20" id="o8B-2T-k4R"/>
+                            <constraint firstItem="zy2-AG-MRA" firstAttribute="centerY" secondItem="Bbn-2l-5kD" secondAttribute="centerY" multiplier="1.05" id="qVs-TY-bDK"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Home" image="house.fill" catalog="system" id="5GD-qt-hsp"/>
+                    <connections>
+                        <outlet property="campusMinistriesButton" destination="vaq-a8-TsV" id="Umj-0a-Q5C"/>
+                        <outlet property="contentView" destination="zy2-AG-MRA" id="XPS-fh-aLZ"/>
+                        <outlet property="findChurchButton" destination="cfO-RR-sUx" id="Bqf-ap-fCV"/>
+                        <outlet property="learnAboutGodButton" destination="faV-Q8-pp2" id="XBd-HZ-KD9"/>
+                        <outlet property="openJournalButton" destination="tIX-IG-U52" id="mS3-89-gYg"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="VS6-fW-C1m" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-182.44274809160305" y="-137.32394366197184"/>
+        </scene>
+        <!--Login View Controller-->
+        <scene sceneID="35d-Mt-ja5">
+            <objects>
+                <viewController storyboardIdentifier="LoginViewController" id="S03-qw-O9A" customClass="LoginViewController" customModule="CoxElizabeth_FinalProject" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="wog-RZ-o2n">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="15" translatesAutoresizingMaskIntoConstraints="NO" id="YaX-WH-RCw">
+                                <rect key="frame" x="120.66666666666667" y="310.66666666666669" width="151.66666666666663" height="231.00000000000006"/>
+                                <subviews>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter email" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="dSS-5I-Rd0">
+                                        <rect key="frame" x="0.0" y="0.0" width="151.66666666666666" height="34"/>
+                                        <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </textField>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="NEl-cu-IAW">
+                                        <rect key="frame" x="0.0" y="49" width="151.66666666666666" height="34"/>
+                                        <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                        <textInputTraits key="textInputTraits" secureTextEntry="YES"/>
+                                    </textField>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bag-YV-Uuc">
+                                        <rect key="frame" x="0.0" y="98" width="151.66666666666666" height="34.333333333333343"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Log In">
+                                            <color key="baseForegroundColor" red="0.096049996720000003" green="0.072398965260000003" blue="0.32735985820000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="loginButtonTapped:" destination="S03-qw-O9A" eventType="touchUpInside" id="8ax-C6-OUt"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z3O-B2-Khh">
+                                        <rect key="frame" x="0.0" y="147.33333333333331" width="151.66666666666666" height="34.333333333333343"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Sign up!">
+                                            <color key="baseForegroundColor" red="0.096049996720000003" green="0.072398965260000003" blue="0.32735985820000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="signUpButtonTapped:" destination="S03-qw-O9A" eventType="touchUpInside" id="XZ3-9w-AwK"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jeS-Nm-Ecc">
+                                        <rect key="frame" x="0.0" y="196.66666666666663" width="151.66666666666666" height="34.333333333333343"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Forgot Password"/>
+                                        <connections>
+                                            <action selector="forgotPasswordTapped:" destination="S03-qw-O9A" eventType="touchUpInside" id="xpw-gY-FJg"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="RM2-L7-0sO"/>
+                        <color key="backgroundColor" name="App Background"/>
+                        <constraints>
+                            <constraint firstItem="YaX-WH-RCw" firstAttribute="centerX" secondItem="wog-RZ-o2n" secondAttribute="centerX" id="5bq-Yf-V7a"/>
+                            <constraint firstItem="YaX-WH-RCw" firstAttribute="centerY" secondItem="wog-RZ-o2n" secondAttribute="centerY" id="kLL-Vs-nLw"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="emailTextField" destination="dSS-5I-Rd0" id="RZ1-Sg-I26"/>
+                        <outlet property="passwordTextField" destination="NEl-cu-IAW" id="pQw-dt-M8D"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="IvW-tb-LIr" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1248" y="639"/>
+        </scene>
+        <!--Signup View Controller-->
+        <scene sceneID="M83-dR-H9O">
+            <objects>
+                <viewController storyboardIdentifier="SignupViewController" id="iXL-eD-eXG" customClass="SignupViewController" customModule="CoxElizabeth_FinalProject" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Fk8-hv-KDx">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="WLZ-OA-eaW">
+                                <rect key="frame" x="114" y="293.66666666666663" width="165" height="264.66666666666663"/>
+                                <subviews>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Name (optional)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="OHZ-le-uG5">
+                                        <rect key="frame" x="0.0" y="0.0" width="165" height="34"/>
+                                        <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </textField>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter email" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="jCw-cb-7nR">
+                                        <rect key="frame" x="0.0" y="46" width="165" height="34"/>
+                                        <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </textField>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="7at-2L-ZSu">
+                                        <rect key="frame" x="0.0" y="92" width="165" height="34"/>
+                                        <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                        <textInputTraits key="textInputTraits" autocorrectionType="no" returnKeyType="next" secureTextEntry="YES"/>
+                                    </textField>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Confirm password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="tWW-G0-Ku5">
+                                        <rect key="frame" x="0.0" y="138" width="165" height="34"/>
+                                        <fontDescription key="fontDescription" name="HiraMinProN-W3" family="Hiragino Mincho ProN" pointSize="16"/>
+                                        <textInputTraits key="textInputTraits" secureTextEntry="YES" textContentType="password"/>
+                                    </textField>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Upn-9c-hHv">
+                                        <rect key="frame" x="0.0" y="184" width="165" height="34.333333333333343"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Create Account">
+                                            <color key="baseForegroundColor" red="0.096049996720000003" green="0.072398965260000003" blue="0.32735985820000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="createAccountButtonTapped:" destination="iXL-eD-eXG" eventType="touchUpInside" id="7gg-kO-Q9z"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ndK-Uv-giF">
+                                        <rect key="frame" x="0.0" y="230.33333333333331" width="165" height="34.333333333333314"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Back to Login">
+                                            <color key="baseForegroundColor" red="0.096049996720000003" green="0.072398965260000003" blue="0.32735985820000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="backToLoginButtonTapped:" destination="iXL-eD-eXG" eventType="touchUpInside" id="L0g-dd-fdQ"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="IVs-mS-SvI"/>
+                        <color key="backgroundColor" name="App Background"/>
+                        <constraints>
+                            <constraint firstItem="WLZ-OA-eaW" firstAttribute="centerY" secondItem="Fk8-hv-KDx" secondAttribute="centerY" id="A3V-Pl-2cK"/>
+                            <constraint firstItem="WLZ-OA-eaW" firstAttribute="centerX" secondItem="Fk8-hv-KDx" secondAttribute="centerX" id="oVo-Mt-cV6"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="confirmPasswordTextField" destination="tWW-G0-Ku5" id="04A-xy-bb8"/>
+                        <outlet property="emailTextField" destination="jCw-cb-7nR" id="3xv-aU-d6c"/>
+                        <outlet property="nameTextField" destination="OHZ-le-uG5" id="3zu-s9-2fq"/>
+                        <outlet property="passwordTextField" destination="7at-2L-ZSu" id="T6i-iu-FAd"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="zda-8c-nvB" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-415" y="639"/>
+        </scene>
+        <!--Profile-->
+        <scene sceneID="ZCV-6h-xem">
+            <objects>
+                <viewController storyboardIdentifier="ProfileViewController" title="Profile" id="9rf-gN-hpM" customClass="ProfileViewController" customModule="CoxElizabeth_FinalProject" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="UVc-WB-ooM">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="4oY-Uk-yBA">
+                                <rect key="frame" x="16" y="138" width="361" height="541.66666666666663"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="person.circle.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="tHd-OF-RpM">
+                                        <rect key="frame" x="105.66666666666669" y="0.6666666666666714" width="150" height="148.66666666666663"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="150" id="2jb-YC-72t"/>
+                                            <constraint firstAttribute="width" constant="150" id="31P-xk-fln"/>
+                                        </constraints>
+                                    </imageView>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jVJ-LF-IuT">
+                                        <rect key="frame" x="88.666666666666671" y="170" width="183.66666666666663" height="34.333333333333343"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Tap to Change Photo"/>
+                                        <connections>
+                                            <action selector="changePhotoTapped:" destination="9rf-gN-hpM" eventType="touchDragInside" id="8kd-Ff-uej"/>
+                                            <action selector="changePhotoTapped:" destination="9rf-gN-hpM" eventType="touchUpInside" id="fqe-Nk-emX"/>
+                                        </connections>
+                                    </button>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Name:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lGX-Yt-i3f">
+                                        <rect key="frame" x="155.66666666666666" y="224.33333333333331" width="49.666666666666657" height="20.333333333333343"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter preferred name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Ltk-Yo-Krb">
+                                        <rect key="frame" x="97.666666666666671" y="264.66666666666669" width="165.66666666666663" height="34"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </textField>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Preferred Church:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="46f-3K-zap">
+                                        <rect key="frame" x="112.66666666666667" y="318.66666666666669" width="135.66666666666663" height="20.333333333333314"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Type preference, if any" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="7M8-Rw-oG0">
+                                        <rect key="frame" x="92.666666666666686" y="359" width="176" height="34"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </textField>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Preferred Ministry:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eHU-pY-s5z">
+                                        <rect key="frame" x="110" y="413" width="141" height="20.333333333333314"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Type Preference, if any" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="cop-XH-LBZ">
+                                        <rect key="frame" x="92.333333333333329" y="453.33333333333337" width="176.33333333333337" height="34"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </textField>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z5r-Mn-1qb">
+                                        <rect key="frame" x="123.66666666666666" y="507.33333333333331" width="113.66666666666666" height="34.333333333333314"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Save Profile"/>
+                                        <connections>
+                                            <action selector="saveProfileTapped:" destination="9rf-gN-hpM" eventType="touchUpInside" id="ttW-JH-2zl"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="tHd-OF-RpM" firstAttribute="centerX" secondItem="4oY-Uk-yBA" secondAttribute="centerX" id="Wcy-b8-g4q"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Uj5-iw-jqe"/>
+                        <color key="backgroundColor" name="App Background"/>
+                        <constraints>
+                            <constraint firstItem="4oY-Uk-yBA" firstAttribute="top" secondItem="Uj5-iw-jqe" secondAttribute="top" constant="20" id="26N-ir-Qqg"/>
+                            <constraint firstItem="Uj5-iw-jqe" firstAttribute="trailing" secondItem="4oY-Uk-yBA" secondAttribute="trailing" constant="16" id="Ea4-x4-E5u"/>
+                            <constraint firstItem="4oY-Uk-yBA" firstAttribute="leading" secondItem="Uj5-iw-jqe" secondAttribute="leading" constant="16" id="Vfe-N4-yA8"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Profile" image="person.circle" catalog="system" id="9CE-pX-Ebw"/>
+                    <connections>
+                        <outlet property="churchTextField" destination="7M8-Rw-oG0" id="E6b-aV-mMT"/>
+                        <outlet property="ministryTextField" destination="cop-XH-LBZ" id="XZG-IL-VK2"/>
+                        <outlet property="nameTextField" destination="Ltk-Yo-Krb" id="wgX-lU-nZu"/>
+                        <outlet property="profileImageView" destination="tHd-OF-RpM" id="L4r-dC-55v"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="4sZ-qA-nQx" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="674" y="639"/>
+        </scene>
+        <!--Tab Bar Controller-->
+        <scene sceneID="zem-M4-uJk">
+            <objects>
+                <tabBarController storyboardIdentifier="MainTabBarController" id="6nz-FI-k7D" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="wH2-Mn-ed1">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="3u9-bU-J5u" kind="relationship" relationship="viewControllers" id="4r0-Sl-gJj"/>
+                        <segue destination="LXa-mU-7ig" kind="relationship" relationship="viewControllers" id="naw-ka-znU"/>
+                        <segue destination="uRa-Wg-TtT" kind="relationship" relationship="viewControllers" id="A9U-Fc-5k2"/>
+                        <segue destination="BYl-TE-jm5" kind="relationship" relationship="viewControllers" id="snc-c2-EdI"/>
+                        <segue destination="Hbv-m7-w4q" kind="relationship" relationship="viewControllers" id="7zi-Cn-rUC"/>
+                        <segue destination="9rf-gN-hpM" kind="relationship" relationship="viewControllers" id="yfH-IL-IVa"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="avy-AE-ALB" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1248" y="-137"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="gearshape" catalog="system" width="128" height="123"/>
+        <image name="house.fill" catalog="system" width="128" height="104"/>
+        <image name="lightbulb.max" catalog="system" width="121" height="128"/>
+        <image name="mappin.and.ellipse" catalog="system" width="110" height="128"/>
+        <image name="pencil.and.scribble" catalog="system" width="128" height="86"/>
+        <image name="person.circle" catalog="system" width="128" height="123"/>
+        <image name="person.circle.fill" catalog="system" width="128" height="123"/>
+        <namedColor name="App Background">
+            <color red="0.80500000715255737" green="0.9089999794960022" blue="0.80699998140335083" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <namedColor name="Text: Primary">
+            <color red="0.164000004529953" green="0.25900000333786011" blue="0.50800001621246338" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <namedColor name="Views">
+            <color red="0.99099999666213989" green="0.99299997091293335" blue="0.95899999141693115" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray4Color">
+            <color red="0.81960784310000001" green="0.81960784310000001" blue="0.83921568629999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
